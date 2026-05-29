@@ -1,0 +1,36 @@
+{
+  "rules": [
+    {
+      "name": "any-error-alert",
+      "enabled": true,
+      "type": "error_match",
+      "conditions": [
+        {
+          "field": "level",
+          "operator": "equals",
+          "value": "Error"
+        }
+      ],
+      "cooldown_secs": 0,
+      "severity": "High",
+      "message_template": "Error detected: {{message}}",
+      "notifications": ["console"]
+    },
+    {
+      "name": "error-rate-over-10",
+      "enabled": true,
+      "type": "error_rate_exceeds",
+      "conditions": [
+        {
+          "field": "error_rate",
+          "operator": "greater_than",
+          "value": "10"
+        }
+      ],
+      "cooldown_secs": 0,
+      "severity": "Critical",
+      "message_template": "Error rate exceeded 10%: {{error_rate}}%",
+      "notifications": ["console"]
+    }
+  ]
+}

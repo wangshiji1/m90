@@ -1,0 +1,87 @@
+{
+  "name": "security-audit",
+  "version": "1.0",
+  "description": "Security audit and threat detection rules",
+  "author": null,
+  "created_at": "2026-05-29T20:10:06.871182100+08:00",
+  "anomaly_rules": {
+    "error_rate_threshold": 15.0,
+    "spike_factor": 2.0,
+    "slow_threshold_ms": 10000.0,
+    "repeat_threshold": 5
+  },
+  "alert_rules": {
+    "enabled": true,
+    "default_cooldown_secs": 30,
+    "rules": [
+      {
+        "name": "path-scanning",
+        "enabled": true,
+        "type": "keyword_match",
+        "conditions": [
+          {
+            "field": "message",
+            "operator": "contains",
+            "value": "scanning"
+          }
+        ],
+        "cooldown_secs": 60,
+        "severity": "High",
+        "message_template": "Path scanning detected: {{message}}",
+        "notifications": [
+          "console"
+        ]
+      },
+      {
+        "name": "auth-failure-burst",
+        "enabled": true,
+        "type": "keyword_match",
+        "conditions": [
+          {
+            "field": "message",
+            "operator": "contains",
+            "value": "Authentication failed"
+          }
+        ],
+        "cooldown_secs": 30,
+        "severity": "High",
+        "message_template": "Auth failure: {{message}}",
+        "notifications": [
+          "console"
+        ]
+      },
+      {
+        "name": "403-forbidden",
+        "enabled": true,
+        "type": "status_code_match",
+        "conditions": [
+          {
+            "field": "status",
+            "operator": "equals",
+            "value": "403"
+          }
+        ],
+        "cooldown_secs": 60,
+        "severity": "Medium",
+        "message_template": "Forbidden access from {{remote_addr}} to {{uri}}",
+        "notifications": [
+          "console"
+        ]
+      }
+    ]
+  },
+  "filter_rules": {
+    "levels": [
+      "ERROR",
+      "WARN",
+      "FATAL"
+    ],
+    "sources": [
+      "Nginx-Access",
+      "Nginx-Error"
+    ],
+    "keywords": null,
+    "exclude_patterns": null,
+    "time_range": null
+  }
+}

@@ -1,0 +1,20 @@
+2026-05-28 10:05:20 [INFO] [user-service] [trace-abc123] [span-def456] User login successful: user_id=123
+2026-05-28 10:05:21 [DEBUG] [user-service] [trace-abc124] [span-def457] Executing SQL query: SELECT * FROM users WHERE id = ?
+2026-05-28 10:05:22 [WARN] [user-service] [trace-abc125] [span-def458] High memory usage detected: 85%
+2026-05-28 10:05:23 [ERROR] [user-service] [trace-abc126] [span-def459] Database connection timeout after 30s
+2026-05-28 10:05:24 [ERROR] [user-service] [trace-abc126] [span-def459] Failed to fetch user data: connection refused
+2026-05-28 10:05:25 [INFO] [order-service] [trace-abc127] [span-def460] Order created: order_id=456, amount=99.99
+2026-05-28 10:05:26 [ERROR] [payment-service] [trace-abc128] [span-def461] Payment gateway error: invalid credentials
+2026-05-28 10:05:27 [ERROR] [payment-service] [trace-abc129] [span-def462] Payment gateway error: invalid credentials
+2026-05-28 10:05:28 [ERROR] [payment-service] [trace-abc130] [span-def463] Payment gateway error: invalid credentials
+2026-05-28 10:05:29 [ERROR] [payment-service] [trace-abc131] [span-def464] Payment gateway error: invalid credentials
+2026-05-28 10:05:30 [ERROR] [payment-service] [trace-abc132] [span-def465] Payment gateway error: invalid credentials
+2026-05-28 10:05:31 [ERROR] [payment-service] [trace-abc133] [span-def466] Payment gateway error: invalid credentials
+2026-05-28 10:05:32 [ERROR] [payment-service] [trace-abc134] [span-def467] Payment gateway error: invalid credentials
+2026-05-28 10:05:33 [ERROR] [payment-service] [trace-abc135] [span-def468] Payment gateway error: invalid credentials
+2026-05-28 10:05:34 [ERROR] [payment-service] [trace-abc136] [span-def469] Payment gateway error: invalid credentials
+2026-05-28 10:05:35 [ERROR] [payment-service] [trace-abc137] [span-def470] Payment gateway error: invalid credentials
+2026-05-28 10:05:36 [FATAL] [order-service] [trace-abc138] [span-def471] Critical system failure: out of memory
+2026-05-28 10:05:37 [INFO] [user-service] [trace-abc139] [span-def472] User registered: user_id=456
+{"timestamp":"2026-05-28T10:05:38+08:00","level":"info","service":"notification-service","message":"Email sent to user@example.com","duration_ms":125}
+{"timestamp":"2026-05-28T10:05:39+08:00","level":"error","service":"notification-service","message":"Failed to send SMS: provider timeout","error_code":"SMS-001"}

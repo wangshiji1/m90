@@ -1,0 +1,13 @@
+2026-05-28 10:05:20.123 UTC [12345] LOG:  statement: SELECT * FROM users WHERE id = 1
+2026-05-28 10:05:21.456 UTC [12346] LOG:  duration: 125.432 ms  statement: SELECT * FROM orders WHERE status = 'pending'
+2026-05-28 10:05:22.789 UTC [12347] ERROR:  relation "non_existent_table" does not exist at character 15
+2026-05-28 10:05:23.012 UTC [12347] STATEMENT:  SELECT * FROM non_existent_table
+2026-05-28 10:05:24.345 UTC [12348] WARNING:  slow query detected, duration: 6500.123 ms, statement: SELECT COUNT(*) FROM large_table
+2026-05-28 10:05:25.678 UTC [12349] ERROR:  duplicate key value violates unique constraint "users_pkey"
+2026-05-28 10:05:25.679 UTC [12349] DETAIL:  Key (id)=(123) already exists.
+2026-05-28 10:05:26.901 UTC [12350] LOG:  duration: 5800.456 ms  execute <unnamed>: INSERT INTO audit_log (action, user_id) VALUES ($1, $2)
+2026-05-28 10:05:27.234 UTC [12351] FATAL:  could not connect to server: Connection refused
+2026-05-28 10:05:28.567 UTC [12352] LOG:  checkpoint complete: wrote 1234 buffers (5.2%)
+2026-05-28 10:05:29.890 UTC [12353] ERROR:  permission denied for table secret_data
+2026-05-28 10:05:30.123 UTC [12354] ERROR:  deadlock detected
+2026-05-28 10:05:30.124 UTC [12354] DETAIL:  Process 12354 waits for ShareLock on transaction 456; blocked by process 12355.

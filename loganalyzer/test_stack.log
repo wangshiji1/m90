@@ -1,0 +1,32 @@
+2026-05-28T10:05:20.123 INFO [user-service] [traceId=abc123, spanId=def456] User login successful user_id=1001
+2026-05-28T10:05:21.456 ERROR [order-service] [traceId=xyz789, spanId=uvw012] NullPointerException occurred
+    at com.example.orderservice.OrderService.processOrder(OrderService.java:123)
+    at com.example.orderservice.OrderController.createOrder(OrderController.java:456)
+    at com.example.orderservice.OrderManager.execute(OrderManager.java:789)
+    ... 15 more
+Caused by: java.sql.SQLException: Connection refused
+    at org.springframework.jdbc.JdbcTemplate.query(JdbcTemplate.java:321)
+    at org.springframework.jdbc.DataSource.getConnection(DataSource.java:156)
+    ... 10 more
+2026-05-28T10:05:22.789 WARN [payment-service] [traceId=aaa111, spanId=bbb222] Slow query detected
+2026-05-28T10:05:23.012 ERROR [gateway] [traceId=ccc333, spanId=ddd444] Request failed
+Traceback (most recent call last):
+  File "/app/api/client.py", line 123, in send_http_request
+    resp = client.post(url, data)
+  File "/app/payment/utils.py", line 456, in process_payment
+    validate_input(data)
+  File "/app/payment/utils.py", line 420, in validate_input
+    raise ValueError("Invalid amount")
+ValueError: Invalid amount
+2026-05-28T10:05:24.567 INFO [auth-service] [traceId=eee555, spanId=fff666] Token validated user_id=1002
+2026-05-28T10:05:25.890 ERROR [user-service] [traceId=ggg777, spanId=hhh888] Database connection failed
+    at com.example.userservice.UserRepository.getUserById(UserRepository.java:234)
+    at com.example.userservice.UserService.getUser(UserService.java:567)
+    ... 8 more
+192.168.1.100 - - [28/May/2026:10:05:26 +0000] "GET /api/users HTTP/1.1" 200 1234 "-" "Mozilla/5.0 (Windows NT 10.0)" 0.123 10.0.0.1:8080
+192.168.1.101 - - [28/May/2026:10:05:27 +0000] "POST /api/orders HTTP/1.1" 500 567 "-" "Mozilla/5.0 (Macintosh)" 2.345 10.0.0.2:8080
+192.168.1.102 - - [28/May/2026:10:05:28 +0000] "GET /health HTTP/1.1" 200 45 "-" "curl/7.68.0" 0.001 10.0.0.3:8080
+2026-05-28 10:05:29.123 UTC [12345] LOG:  connection authorized: user=postgres database=app
+2026-05-28 10:05:29.456 UTC [12345] ERROR:  duplicate key value violates unique constraint "users_pkey"
+2026-05-28 10:05:29.456 UTC [12345] DETAIL:  Key (id)=(1001) already exists.
+2026-05-28T10:05:30.789 INFO [user-service] [traceId=iii999, spanId=jjj000] User logout user_id=1001

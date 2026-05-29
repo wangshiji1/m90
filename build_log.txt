@@ -1,0 +1,188 @@
+﻿cargo.exe :     Checking socket2 v0.6.4
+所在位置 行:1 字符: 64
++ ... ganalyzer"; & "$env:USERPROFILE\.cargo\bin\cargo.exe" check 2>&1 | Ou ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (    Checking socket2 v0.6.4:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+    Checking mio v1.2.1
+   Compiling synstructure v0.13.2
+   Compiling zerovec-derive v0.11.3
+   Compiling displaydoc v0.2.6
+   Compiling serde_derive v1.0.228
+   Compiling libz-sys v1.1.28
+    Checking schannel v0.1.29
+    Checking anstyle-wincon v3.0.11
+    Checking anstyle-query v1.1.5
+    Checking is_terminal_polyfill v1.70.2
+    Checking base64 v0.22.1
+    Checking bitflags v2.11.1
+    Checking tower-layer v0.3.3
+warning: libz-sys@1.1.28: Could not find zlib include paths via pkg-config: Could not run `PKG_CONFIG_ALLOW_SY
+STEM_CFLAGS=1 pkg-config --libs --cflags zlib`
+warning: libz-sys@1.1.28: Compiler family detection failed due to error: ToolNotFound: failed to find tool "gc
+c.exe": program not found (see https://docs.rs/cc/latest/cc/#compile-time-requirements for help)
+error: failed to run custom build command for `libz-sys v1.1.28`
+
+Caused by:
+  process didn't exit successfully: `D:\鏍囨敞\project28\m90\loganalyzer\target\debug\build\libz-sys-1452b119c803
+a1d8\build-script-build` (exit code: 1)
+  --- stdout
+  cargo:rerun-if-env-changed=LIBZ_SYS_STATIC
+  cargo:rerun-if-changed=build.rs
+  cargo:rerun-if-changed=zng/cmake.rs
+  cargo:rerun-if-changed=zng/cc.rs
+  cargo:rerun-if-env-changed=ZLIB_NO_PKG_CONFIG
+  cargo:rerun-if-env-changed=PKG_CONFIG_x86_64-pc-windows-gnu
+  cargo:rerun-if-env-changed=PKG_CONFIG_x86_64_pc_windows_gnu
+  cargo:rerun-if-env-changed=HOST_PKG_CONFIG
+  cargo:rerun-if-env-changed=PKG_CONFIG
+  cargo:rerun-if-env-changed=ZLIB_STATIC
+  cargo:rerun-if-env-changed=ZLIB_DYNAMIC
+  cargo:rerun-if-env-changed=PKG_CONFIG_ALL_STATIC
+  cargo:rerun-if-env-changed=PKG_CONFIG_ALL_DYNAMIC
+  cargo:rerun-if-env-changed=PKG_CONFIG_PATH_x86_64-pc-windows-gnu
+  cargo:rerun-if-env-changed=PKG_CONFIG_PATH_x86_64_pc_windows_gnu
+  cargo:rerun-if-env-changed=HOST_PKG_CONFIG_PATH
+  cargo:rerun-if-env-changed=PKG_CONFIG_PATH
+  cargo:rerun-if-env-changed=PKG_CONFIG_LIBDIR_x86_64-pc-windows-gnu
+  cargo:rerun-if-env-changed=PKG_CONFIG_LIBDIR_x86_64_pc_windows_gnu
+  cargo:rerun-if-env-changed=HOST_PKG_CONFIG_LIBDIR
+  cargo:rerun-if-env-changed=PKG_CONFIG_LIBDIR
+  cargo:rerun-if-env-changed=PKG_CONFIG_SYSROOT_DIR_x86_64-pc-windows-gnu
+  cargo:rerun-if-env-changed=PKG_CONFIG_SYSROOT_DIR_x86_64_pc_windows_gnu
+  cargo:rerun-if-env-changed=HOST_PKG_CONFIG_SYSROOT_DIR
+  cargo:rerun-if-env-changed=PKG_CONFIG_SYSROOT_DIR
+  cargo:rerun-if-env-changed=ZLIB_STATIC
+  cargo:rerun-if-env-changed=ZLIB_DYNAMIC
+  cargo:rerun-if-env-changed=PKG_CONFIG_ALL_STATIC
+  cargo:rerun-if-env-changed=PKG_CONFIG_ALL_DYNAMIC
+  cargo:rerun-if-env-changed=PKG_CONFIG_PATH_x86_64-pc-windows-gnu
+  cargo:rerun-if-env-changed=PKG_CONFIG_PATH_x86_64_pc_windows_gnu
+  cargo:rerun-if-env-changed=HOST_PKG_CONFIG_PATH
+  cargo:rerun-if-env-changed=PKG_CONFIG_PATH
+  cargo:rerun-if-env-changed=PKG_CONFIG_LIBDIR_x86_64-pc-windows-gnu
+  cargo:rerun-if-env-changed=PKG_CONFIG_LIBDIR_x86_64_pc_windows_gnu
+  cargo:rerun-if-env-changed=HOST_PKG_CONFIG_LIBDIR
+  cargo:rerun-if-env-changed=PKG_CONFIG_LIBDIR
+  cargo:rerun-if-env-changed=PKG_CONFIG_SYSROOT_DIR_x86_64-pc-windows-gnu
+  cargo:rerun-if-env-changed=PKG_CONFIG_SYSROOT_DIR_x86_64_pc_windows_gnu
+  cargo:rerun-if-env-changed=HOST_PKG_CONFIG_SYSROOT_DIR
+  cargo:rerun-if-env-changed=PKG_CONFIG_SYSROOT_DIR
+  cargo:warning=Could not find zlib include paths via pkg-config: Could not run `PKG_CONFIG_ALLOW_SYSTEM_CFLAG
+S=1 pkg-config --libs --cflags zlib`
+  The pkg-config command could not be found.
+
+  Most likely, you need to install a pkg-config package for your OS.
+
+  If you've already installed it, ensure the pkg-config command is one of the
+  directories in the PATH environment variable.
+
+  If you did not expect this build to link to a pre-installed system library,
+  then check documentation of the libz-sys crate for an option to
+  build the library from source, or disable features or dependencies
+  that require pkg-config.
+  note, vcpkg did not find zlib: the vcpkg-rs Vcpkg build helper can only find libraries built for the MSVC AB
+I.
+  cargo:rerun-if-env-changed=CC_FORCE_DISABLE
+  CC_FORCE_DISABLE = None
+  cargo:rerun-if-env-changed=CC_x86_64-pc-windows-gnu
+  CC_x86_64-pc-windows-gnu = None
+  cargo:rerun-if-env-changed=CC_x86_64_pc_windows_gnu
+  CC_x86_64_pc_windows_gnu = None
+  cargo:rerun-if-env-changed=HOST_CC
+  HOST_CC = None
+  cargo:rerun-if-env-changed=CC
+  CC = None
+  cargo:rerun-if-env-changed=CC_ENABLE_DEBUG_OUTPUT
+  cargo:warning=Compiler family detection failed due to error: ToolNotFound: failed to find tool "gcc.exe": pr
+ogram not found (see https://docs.rs/cc/latest/cc/#compile-time-requirements for help)
+  cargo:rerun-if-env-changed=CRATE_CC_NO_DEFAULTS
+  CRATE_CC_NO_DEFAULTS = None
+  cargo:rerun-if-env-changed=CFLAGS
+  CFLAGS = None
+  cargo:rerun-if-env-changed=HOST_CFLAGS
+  HOST_CFLAGS = None
+  cargo:rerun-if-env-changed=CFLAGS_x86_64_pc_windows_gnu
+  CFLAGS_x86_64_pc_windows_gnu = None
+  cargo:rerun-if-env-changed=CFLAGS_x86_64-pc-windows-gnu
+  CFLAGS_x86_64-pc-windows-gnu = None
+
+  --- stderr
+
+
+  error occurred in cc-rs: failed to find tool "gcc.exe": program not found (see https://docs.rs/cc/latest/cc/
+#compile-time-requirements for help)
+
+
+warning: build failed, waiting for other jobs to finish...
+error: linking with `x86_64-w64-mingw32-gcc` failed: exit code: 1
+  |
+  = note: "x86_64-w64-mingw32-gcc" "-Wl,D:\\鏍囨敞\\project28\\m90\\loganalyzer\\target\\debug\\deps\\rustcsc0pDu
+\\list.def" "-fno-use-linker-plugin" "-Wl,--dynamicbase" "-Wl,--disable-auto-image-base" "-m64" "-Wl,--high-en
+tropy-va" "<sysroot>\\lib\\rustlib\\x86_64-pc-windows-gnu\\lib\\self-contained\\dllcrt2.o" "D:\\鏍囨敞\\project28
+\\m90\\loganalyzer\\target\\debug\\deps\\rustcsc0pDu\\symbols.o" "<16 object files omitted>" "D:\\鏍囨敞\\project
+28\\m90\\loganalyzer\\target\\debug\\deps\\rustcsc0pDu\\rmeta.o" "<1 object files omitted>" "-Wl,-Bstatic" "D:
+\\鏍囨敞\\project28\\m90\\loganalyzer\\target\\debug\\deps/{libsyn-63cc86de57efd575,libquote-4f6c9bf766faa44d,lib
+proc_macro2-d44506c1da0f09e8,libunicode_ident-93622e47f37b3eb6}.rlib" "<sysroot>\\lib\\rustlib\\x86_64-pc-wind
+ows-gnu\\lib/{libproc_macro-*,librustc_literal_escaper-*,libstd-*,libpanic_unwind-*,libobject-*,libmemchr-*,li
+baddr2line-*,libgimli-*,libcfg_if-*,libwindows_link-*,librustc_demangle-*,libstd_detect-*,libhashbrown-*,libru
+stc_std_workspace_alloc-*,libminiz_oxide-*,libadler2-*,libunwind-*,liblibc-*,librustc_std_workspace_core-*,lib
+alloc-*,libcore-*,libcompiler_builtins-*}.rlib" "-Wl,-Bdynamic" "-lkernel32" "-lkernel32" "-lkernel32" "-lntdl
+l" "-luserenv" "-lws2_32" "-ldbghelp" "-lgcc_eh" "-l:libpthread.a" "-lmsvcrt" "-lmingwex" "-lmingw32" "-lgcc" 
+"-lmsvcrt" "-lmingwex" "-luser32" "-lkernel32" "-Wl,--nxcompat" "-nostartfiles" "-L" "<sysroot>\\lib\\rustlib\
+\x86_64-pc-windows-gnu\\lib\\self-contained" "-o" "D:\\鏍囨敞\\project28\\m90\\loganalyzer\\target\\debug\\deps\\
+serde_derive-6dbce4cbe10e2de1.dll" "-Wl,--gc-sections" "-shared" "-Wl,--out-implib=D:\\鏍囨敞\\project28\\m90\\lo
+ganalyzer\\target\\debug\\deps\\libserde_derive-6dbce4cbe10e2de1.dll.a" "-nodefaultlibs"
+  = note: some arguments are omitted. use `--verbose` to show all linker arguments
+  = note: ld: cannot find D:\鏍囨敞\project28\m90\loganalyzer\target\debug\deps\rustcsc0pDu\list.def: No such fil
+e or directory
+          ld: cannot find D:\鏍囨敞\project28\m90\loganalyzer\target\debug\deps\rustcsc0pDu\symbols.o: No such fi
+le or directory
+          ld: cannot find D:\鏍囨敞\project28\m90\loganalyzer\target\debug\deps\serde_derive-6dbce4cbe10e2de1.ser
+de_derive.d525c4df04e0d248-cgu.00.rcgu.o: No such file or directory
+          ld: cannot find D:\鏍囨敞\project28\m90\loganalyzer\target\debug\deps\serde_derive-6dbce4cbe10e2de1.ser
+de_derive.d525c4df04e0d248-cgu.01.rcgu.o: No such file or directory
+          ld: cannot find D:\鏍囨敞\project28\m90\loganalyzer\target\debug\deps\serde_derive-6dbce4cbe10e2de1.ser
+de_derive.d525c4df04e0d248-cgu.02.rcgu.o: No such file or directory
+          ld: cannot find D:\鏍囨敞\project28\m90\loganalyzer\target\debug\deps\serde_derive-6dbce4cbe10e2de1.ser
+de_derive.d525c4df04e0d248-cgu.03.rcgu.o: No such file or directory
+          ld: cannot find D:\鏍囨敞\project28\m90\loganalyzer\target\debug\deps\serde_derive-6dbce4cbe10e2de1.ser
+de_derive.d525c4df04e0d248-cgu.04.rcgu.o: No such file or directory
+          ld: cannot find D:\鏍囨敞\project28\m90\loganalyzer\target\debug\deps\serde_derive-6dbce4cbe10e2de1.ser
+de_derive.d525c4df04e0d248-cgu.05.rcgu.o: No such file or directory
+          ld: cannot find D:\鏍囨敞\project28\m90\loganalyzer\target\debug\deps\serde_derive-6dbce4cbe10e2de1.ser
+de_derive.d525c4df04e0d248-cgu.06.rcgu.o: No such file or directory
+          ld: cannot find D:\鏍囨敞\project28\m90\loganalyzer\target\debug\deps\serde_derive-6dbce4cbe10e2de1.ser
+de_derive.d525c4df04e0d248-cgu.07.rcgu.o: No such file or directory
+          ld: cannot find D:\鏍囨敞\project28\m90\loganalyzer\target\debug\deps\serde_derive-6dbce4cbe10e2de1.ser
+de_derive.d525c4df04e0d248-cgu.08.rcgu.o: No such file or directory
+          ld: cannot find D:\鏍囨敞\project28\m90\loganalyzer\target\debug\deps\serde_derive-6dbce4cbe10e2de1.ser
+de_derive.d525c4df04e0d248-cgu.09.rcgu.o: No such file or directory
+          ld: cannot find D:\鏍囨敞\project28\m90\loganalyzer\target\debug\deps\serde_derive-6dbce4cbe10e2de1.ser
+de_derive.d525c4df04e0d248-cgu.10.rcgu.o: No such file or directory
+          ld: cannot find D:\鏍囨敞\project28\m90\loganalyzer\target\debug\deps\serde_derive-6dbce4cbe10e2de1.ser
+de_derive.d525c4df04e0d248-cgu.11.rcgu.o: No such file or directory
+          ld: cannot find D:\鏍囨敞\project28\m90\loganalyzer\target\debug\deps\serde_derive-6dbce4cbe10e2de1.ser
+de_derive.d525c4df04e0d248-cgu.12.rcgu.o: No such file or directory
+          ld: cannot find D:\鏍囨敞\project28\m90\loganalyzer\target\debug\deps\serde_derive-6dbce4cbe10e2de1.ser
+de_derive.d525c4df04e0d248-cgu.13.rcgu.o: No such file or directory
+          ld: cannot find D:\鏍囨敞\project28\m90\loganalyzer\target\debug\deps\serde_derive-6dbce4cbe10e2de1.ser
+de_derive.d525c4df04e0d248-cgu.14.rcgu.o: No such file or directory
+          ld: cannot find D:\鏍囨敞\project28\m90\loganalyzer\target\debug\deps\serde_derive-6dbce4cbe10e2de1.ser
+de_derive.d525c4df04e0d248-cgu.15.rcgu.o: No such file or directory
+          ld: cannot find D:\鏍囨敞\project28\m90\loganalyzer\target\debug\deps\rustcsc0pDu\rmeta.o: No such file
+ or directory
+          ld: cannot find D:\鏍囨敞\project28\m90\loganalyzer\target\debug\deps\serde_derive-6dbce4cbe10e2de1.5dx
+9tyefa1gcjxwh6emdkn1rm.rcgu.o: No such file or directory
+          ld: cannot find D:\鏍囨敞\project28\m90\loganalyzer\target\debug\deps\libsyn-63cc86de57efd575.rlib: No 
+such file or directory
+          ld: cannot find D:\鏍囨敞\project28\m90\loganalyzer\target\debug\deps\libquote-4f6c9bf766faa44d.rlib: N
+o such file or directory
+          ld: cannot find D:\鏍囨敞\project28\m90\loganalyzer\target\debug\deps\libproc_macro2-d44506c1da0f09e8.r
+lib: No such file or directory
+          ld: cannot find D:\鏍囨敞\project28\m90\loganalyzer\target\debug\deps\libunicode_ident-93622e47f37b3eb6
+.rlib: No such file or directory
+          
+
+error: could not compile `serde_derive` (lib) due to 1 previous error

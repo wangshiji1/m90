@@ -1,0 +1,107 @@
+============================================================
+  ACCESS PROFILE REPORT
+============================================================
+
+Total Requests: 225295
+Unique IPs:     225285
+
+----------------------------------------
+  TOP SOURCE IPS
+----------------------------------------
+  1. 142.56.157.81 - 2 reqs, 50.0% err, 1536.0ms avg
+     Top: /static/css/style.css, /api/orders
+  2. 243.54.57.218 - 2 reqs, 100.0% err, 1829.5ms avg
+     Top: /api/users
+  3. 140.212.144.31 - 2 reqs, 100.0% err, 1229.5ms avg
+     Top: /api/payments, /health
+  4. 87.125.41.53 - 2 reqs, 50.0% err, 586.5ms avg
+     Top: /static/css/style.css
+  5. 179.15.69.180 - 2 reqs, 50.0% err, 377.5ms avg
+     Top: /health, /api/products
+  6. 60.5.99.45 - 2 reqs, 0.0% err, 1065.5ms avg
+     Top: /api/payments, /api/users
+  7. 26.224.195.49 - 2 reqs, 0.0% err, 1739.5ms avg
+     Top: /static/css/style.css
+  8. 155.86.216.202 - 2 reqs, 0.0% err, 1826.5ms avg
+     Top: /api/payments, /api/products
+  9. 180.196.168.116 - 2 reqs, 50.0% err, 1159.5ms avg
+     Top: /api/products, /api/users
+  10. 65.106.232.183 - 2 reqs, 100.0% err, 56.0ms avg
+     Top: /static/css/style.css, /login
+
+----------------------------------------
+  ENDPOINT DISTRIBUTION
+----------------------------------------
+  1. [GET] GET /api/users - 16240 hits, 1263.7ms avg, 2383.0ms p95
+  2. [GET] GET /static/css/style.css - 16120 hits, 1253.9ms avg, 2380.0ms p95
+  3. [GET] GET /health - 16097 hits, 1260.9ms avg, 2381.0ms p95
+  4. [GET] GET /api/payments - 16090 hits, 1245.9ms avg, 2376.0ms p95
+  5. [GET] GET /login - 15973 hits, 1253.9ms avg, 2372.0ms p95
+  6. [GET] GET /api/orders - 15955 hits, 1254.8ms avg, 2378.0ms p95
+  7. [GET] GET /api/products - 15945 hits, 1244.3ms avg, 2373.0ms p95
+  8. [PUT] PUT /api/products - 5511 hits, 1245.9ms avg, 2376.0ms p95
+  9. [DELETE] DELETE /login - 5508 hits, 1260.0ms avg, 2376.0ms p95
+  10. [DELETE] DELETE /api/orders - 5497 hits, 1264.3ms avg, 2376.0ms p95
+  11. [PUT] PUT /static/css/style.css - 5466 hits, 1257.0ms avg, 2376.0ms p95
+  12. [POST] POST /static/css/style.css - 5447 hits, 1265.4ms avg, 2379.0ms p95
+  13. [POST] POST /api/products - 5430 hits, 1254.8ms avg, 2385.0ms p95
+  14. [POST] POST /login - 5426 hits, 1264.1ms avg, 2385.0ms p95
+  15. [POST] POST /health - 5418 hits, 1257.1ms avg, 2380.0ms p95
+
+----------------------------------------
+  ERROR ENDPOINTS
+----------------------------------------
+  1. GET /api/users - 8731 errors (53.8%), 16240 total
+  2. GET /api/payments - 8699 errors (54.1%), 16090 total
+  3. GET /health - 8646 errors (53.7%), 16097 total
+  4. GET /api/orders - 8641 errors (54.2%), 15955 total
+  5. GET /login - 8636 errors (54.1%), 15973 total
+  6. GET /static/css/style.css - 8613 errors (53.4%), 16120 total
+  7. GET /api/products - 8499 errors (53.3%), 15945 total
+  8. DELETE /login - 3010 errors (54.6%), 5508 total
+  9. PUT /api/products - 2972 errors (53.9%), 5511 total
+  10. DELETE /api/products - 2969 errors (54.8%), 5418 total
+
+----------------------------------------
+  STATUS CODE DISTRIBUTION
+----------------------------------------
+  200 - 52099 ( 23.1%) -----------
+  400 - 17553 (  7.8%) xxx
+  301 - 17451 (  7.7%) ---
+  404 - 17361 (  7.7%) xxx
+  503 - 17335 (  7.7%) ###
+  500 - 17325 (  7.7%) ###
+  403 - 17289 (  7.7%) xxx
+  502 - 17269 (  7.7%) ###
+  401 - 17237 (  7.7%) xxx
+  302 - 17192 (  7.6%) ---
+  201 - 17184 (  7.6%) ---
+
+----------------------------------------
+  RESPONSE TIME STATS
+----------------------------------------
+  Avg:  1254.5ms
+  Min:  10.0ms
+  Max:  2500.0ms
+  P50:  1254.0ms
+  P90:  2252.0ms
+  P95:  2378.0ms
+  P99:  2476.0ms
+  Slow (>2000ms): 45258 requests
+
+----------------------------------------
+  HTTP METHOD DISTRIBUTION
+----------------------------------------
+  GET - 112420 (49.9%)
+  DELETE - 37795 (16.8%)
+  PUT - 37622 (16.7%)
+  POST - 37458 (16.6%)
+
+----------------------------------------
+  TOP USER AGENTS
+----------------------------------------
+  1. Mozilla/5.0 (Windows NT 10.0) AppleWebKit/537.36 (75224 hits, 33.4%)
+  2. Mozilla/5.0 (Macintosh) AppleWebKit/537.36 (75046 hits, 33.3%)
+  3. Mozilla/5.0 (Linux) AppleWebKit/537.36 (75025 hits, 33.3%)
+
+============================================================
